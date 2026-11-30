@@ -1,301 +1,212 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IBMT Clinical | The AI-native CRO for clinical trials in Africa</title>
-<meta name="description" content="IBMT Clinical helps sponsors and CROs start and run clinical trials in Africa, from regulatory submission to trial execution.">
-<link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:title" content="IBMT Clinical">
-<meta property="og:description" content="The AI-native CRO for clinical trials in Africa">
-<meta property="og:image" content="logo.png">
+<title>IBMT Clinical | Precision medicine for the genetics of every patient</title>
+<meta name="description" content="IBMT Clinical is an AI-native drug development company: we source shelved clinical-stage drugs, predict who they will work for with ancestry-aware genomics, and prove them in trials across Africa, the US and Europe.">
+<link rel="canonical" href="https://ibmtclinical.com/">
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#023047">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IBMT Clinical">
+<meta property="og:title" content="IBMT Clinical | Precision medicine for the genetics of every patient">
+<meta property="og:description" content="IBMT Clinical is an AI-native drug development company: we source shelved clinical-stage drugs, predict who they will work for with ancestry-aware genomics, and prove them in trials across Africa, the US and Europe.">
+<meta property="og:url" content="https://ibmtclinical.com/">
+<meta property="og:image" content="https://ibmtclinical.com/logo.png">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --navy:#142A4A; --deep:#0E1F38; --teal:#00796B; --teal-lt:#3CC2B0;
-  --mist:#EEF2F6; --slate:#55627A; --line:#D7DEE7; --ink:#142A4A; --white:#fff;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
-a{color:var(--teal)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--teal-lt);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.15;letter-spacing:-0.02em;margin:0}
-h2{font-size:clamp(28px,3.4vw,38px);font-weight:700;max-width:22ch}
-p{margin:0}
-
-/* header */
-header.top{background:var(--navy);color:var(--white)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--white);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-0.01em}
-.brand .mark{width:6px;height:26px;border-radius:2px;background:var(--teal-lt)}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-.nav ul a{color:#C9D5E4;text-decoration:none;font-size:15px;font-weight:500}
-.nav ul a:hover{color:var(--white)}
-
-/* hero */
-.hero{background:var(--navy);color:var(--white);padding:64px 0 88px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(36px,5vw,58px);font-weight:700;max-width:14ch}
-.hero .lede{margin-top:22px;font-size:19px;color:#C9D5E4;max-width:46ch}
-.btns{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent}
-.btn.primary{background:var(--teal-lt);color:var(--deep)}
-.btn.primary:hover{background:#5ED3C3}
-.btn.ghost{border-color:#3A5478;color:var(--white)}
-.btn.ghost:hover{border-color:#C9D5E4}
-
-/* hero services panel: the one memorable element */
-.panel{background:var(--deep);border:1px solid #23395C;border-radius:10px;padding:26px 26px 22px;margin:0}
-.panel h2{font-size:21px;line-height:1.3;letter-spacing:-0.01em;font-weight:700;max-width:none;color:var(--white)}
-.panel .sub{color:#9FB1C8;font-size:14px;margin:6px 0 14px}
-.panel ul{list-style:none;margin:0;padding:0}
-.panel li{display:grid;grid-template-columns:20px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #1E3456}
-.panel li:first-child{border-top:0}
-.panel li svg{width:18px;height:18px}
-.panel li span{font-size:15.5px;color:#E6EDF6;font-weight:500}
-.panel li.lead span{font-weight:600;color:var(--white)}
-.panel li em{font-style:normal;font-size:12.5px;font-weight:600;color:var(--deep);background:var(--teal-lt);padding:3px 8px;border-radius:4px;white-space:nowrap}
-.panel .foot{margin-top:14px;padding-top:14px;border-top:1px dashed #33507A;font-size:14px;color:#C9D5E4;line-height:1.5}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* sections */
-section{padding:88px 0}
-section.alt{background:var(--mist)}
-.intro{margin-top:16px;color:var(--slate);max-width:62ch;font-size:18px}
-
-/* problem */
-.problem .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.problem .body p+p{margin-top:16px}
-.problem .body p{color:var(--slate);max-width:56ch}
-.compare{display:grid;gap:26px}
-.compare .row .lbl{display:flex;justify-content:space-between;font-size:15px;font-weight:500;margin-bottom:8px}
-.compare .row .lbl strong{font-size:22px;font-weight:700;letter-spacing:-0.01em}
-.meter{height:22px;background:var(--white);border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.meter i{display:block;height:100%;background:var(--navy)}
-.meter.t i{background:var(--teal)}
-.compare small{color:var(--slate);font-size:13px}
-
-/* services */
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
-.services div{border-top:3px solid var(--teal);padding-top:20px}
-.services h3{font-size:20px;font-weight:600;margin-bottom:10px}
-.services p{color:var(--slate);font-size:16px}
-.services .later{border-top-color:var(--line)}
-.services .tag.ai{background:#DFF5F1;color:#00695C;font-weight:600}
-.services .tag{display:inline-block;margin-left:8px;font-size:12.5px;font-weight:500;color:var(--slate);background:var(--mist);padding:2px 8px;border-radius:4px;vertical-align:middle}
-
-/* steps (a real sequence) */
-.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
-.steps li{counter-increment:s;position:relative;padding-left:56px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--white);display:grid;place-items:center;font-weight:600;font-size:16px}
-.steps h3{font-size:19px;font-weight:600;margin-bottom:8px}
-.steps p{color:var(--slate);font-size:16px}
-
-/* founder */
-.founder .wrap{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:start}
-.founder img{width:200px;height:200px;border-radius:50%;object-fit:cover;display:block}
-.founder h3{font-size:24px;font-weight:700}
-.founder .role{color:var(--slate);font-weight:500;margin-top:4px}
-.founder .bio{margin-top:18px;max-width:64ch;color:#2B3E5C}
-.founder .bio p+p{margin-top:14px}
-
-/* contact */
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-.contact .mail{margin-top:20px;font-size:19px;font-weight:600}
-form{display:grid;gap:14px}
-label{font-size:14px;font-weight:600;display:grid;gap:6px}
-input,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #BFCAD8;border-radius:6px;background:var(--white);color:var(--ink)}
-textarea{min-height:130px;resize:vertical}
-button{font:inherit;font-weight:600;font-size:16px;padding:13px 22px;border:0;border-radius:6px;background:var(--navy);color:var(--white);cursor:pointer;justify-self:start}
-button:hover{background:#1E3A63}
-.hp{position:absolute;left:-9999px}
-#form-status{margin:0;font-size:15px;font-weight:500}
-#form-status.ok{color:#00695C}
-#form-status.err{color:#B3261E}
-button:disabled{opacity:.7;cursor:wait}
-
-footer{background:var(--deep);color:#9FB1C8;padding:32px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer a{color:#C9D5E4}
-
-@media (max-width:900px){
-  .hero .wrap,.problem .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
-  .services,.steps{grid-template-columns:1fr;gap:32px}
-  .founder .wrap{grid-template-columns:1fr;gap:24px}
-  .founder img{width:150px;height:150px}
-  .nav ul{display:none}
-  section{padding:64px 0}
-  .hero{padding:40px 0 64px}
-}
-@media (max-width:480px){
-  .panel{padding:20px 18px 16px}
-  .panel li{grid-template-columns:20px 1fr}
-  .panel li em{grid-column:2;justify-self:start}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script defer src="assets/js/site.js"></script>
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap nav">
-    <a class="brand" href="#"><span class="mark" aria-hidden="true"></span>IBMT Clinical</a>
-    <nav aria-label="Main"><ul>
-      <li><a href="#why">Why Africa</a></li>
-      <li><a href="#services">What we do</a></li>
-      <li><a href="#team">Team</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">IBMT <span>Clinical</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#platform">Platform</a>
+      <a href="pipeline.html">Pipeline</a>
+      <a href="partnering.html">Partnering</a>
+      <a href="company.html">Company</a>
+      <a href="news.html">News</a>
+    </nav>
+    <a class="btn btn-amber" href="index.html#contact">Get in touch</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></button>
   </div>
 </header>
-
-<main>
-<div class="hero">
-  <div class="wrap">
-    <div>
-      <h1>The AI-native CRO for clinical trials in Nigeria</h1>
-      <p class="lede">We help sponsors and CROs start and run clinical trials in Africa, from regulatory submission to trial execution.</p>
-      <div class="btns">
-        <a class="btn primary" href="#contact">Talk to us about a study</a>
-        <a class="btn ghost" href="#services">See what we do</a>
-      </div>
-    </div>
-
-    <div class="panel">
-      <h2>Your gateway to faster, decentralized clinical trials in Africa</h2>
-      <p class="sub">One partner from first submission to final data.</p>
-      <ul>
-        <li class="lead"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Regulatory preparation and submissions</span><em>AI + expert review</em></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Site readiness and activation</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Trial supply management</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Patient recruitment</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Electronic data capture</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Data monitoring</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Biostatistical analysis</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#3CC2B0"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#0E1F38" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Clinical development consulting</span></li>
-      </ul>
-      <p class="foot">Built for African sites, and designed to plug into the systems sponsors already use, so your team doesn't have to switch tools.</p>
-    </div>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="top">
+    <a class="brand" href="index.html">IBMT <span>Clinical</span></a>
+    <button class="menu-btn menu-close" type="button" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
   </div>
+  <nav aria-label="Mobile">
+    <a href="index.html#platform">Platform</a>
+      <a href="pipeline.html">Pipeline</a>
+      <a href="partnering.html">Partnering</a>
+      <a href="company.html">Company</a>
+      <a href="news.html">News</a>
+  </nav>
+  <a class="btn btn-amber btn-lg" href="index.html#contact">Get in touch</a>
+</div>
+<main id="main">
+<div class="hero">
+  <div class="molecule"><svg viewBox="0 0 600 600" aria-hidden="true">
+<g stroke="#8ECAE6" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round">
+<line x1="370" y1="300" x2="335" y2="360.6"/><line x1="335" y1="360.6" x2="265" y2="360.6"/><line x1="265" y1="360.6" x2="230" y2="300"/><line x1="230" y1="300" x2="265" y2="239.4"/><line x1="265" y1="239.4" x2="335" y2="239.4"/><line x1="335" y1="239.4" x2="370" y2="300"/>
+<line x1="370" y1="300" x2="450" y2="300"/><line x1="450" y1="300" x2="500" y2="245"/><line x1="450" y1="300" x2="500" y2="355"/>
+<line x1="230" y1="300" x2="150" y2="300"/><line x1="150" y1="300" x2="105" y2="235"/><line x1="105" y1="235" x2="40" y2="250"/>
+<line x1="265" y1="239.4" x2="230" y2="170"/><line x1="230" y1="170" x2="270" y2="105"/>
+<line x1="335" y1="360.6" x2="370" y2="430"/><line x1="370" y1="430" x2="445" y2="450"/><line x1="370" y1="430" x2="335" y2="500"/>
+</g>
+<g>
+<circle cx="370" cy="300" r="16" fill="#8ECAE6"/><circle cx="335" cy="360.6" r="16" fill="#8ECAE6"/><circle cx="265" cy="360.6" r="16" fill="#219EBC"/><circle cx="230" cy="300" r="16" fill="#8ECAE6"/><circle cx="265" cy="239.4" r="16" fill="#8ECAE6"/><circle cx="335" cy="239.4" r="16" fill="#219EBC"/>
+<circle cx="450" cy="300" r="14" fill="#8ECAE6"/><circle cx="500" cy="245" r="19" fill="#FB8500"/><circle cx="500" cy="355" r="17" fill="#219EBC"/>
+<circle cx="150" cy="300" r="14" fill="#8ECAE6"/><circle cx="105" cy="235" r="14" fill="#8ECAE6"/><circle cx="40" cy="250" r="19" fill="#FFB703"/>
+<circle cx="230" cy="170" r="14" fill="#8ECAE6"/><circle cx="270" cy="105" r="19" fill="#FB8500"/>
+<circle cx="370" cy="430" r="14" fill="#8ECAE6"/><circle cx="445" cy="450" r="17" fill="#219EBC"/><circle cx="335" cy="500" r="19" fill="#FB8500"/>
+</g>
+</svg></div>
+  <div class="capsule cap-1" aria-hidden="true"><i style="background:#FFB703"></i><i style="background:#FB8500"></i></div>
+  <div class="capsule cap-2" aria-hidden="true"><i style="background:#8ECAE6"></i><i style="background:#219EBC"></i></div>
+  <div class="capsule cap-3" aria-hidden="true"><i style="background:#FFB703"></i><i style="background:#FFFFFF"></i></div>
+  <section class="wrap hero-body">
+    <h1>Precision medicine for the genetics of every patient.</h1>
+    <div class="ainative">
+      <div class="title">AI-native drug development</div>
+      <div class="sub">End to end, from asset discovery to clinical trial execution</div>
+      <div class="rotator" aria-live="polite">
+        <ul>
+            <li><span class="n">01</span>Discovering overlooked clinical-stage assets</li>
+            <li><span class="n">02</span>Predicting drug response from patient genetics</li>
+            <li><span class="n">03</span>Simulating trials before the first patient enrolls</li>
+            <li><span class="n">04</span>Executing trials across Africa and beyond</li>
+        </ul>
+      </div>
+      <ul class="ticks" aria-hidden="true"><li></li><li></li><li></li><li></li></ul>
+    </div>
+  </section>
 </div>
 
-<section class="problem alt" id="why">
+<section class="statement">
   <div class="wrap">
-    <div class="body">
-      <h2>Africa carries a large share of disease but few of the trials</h2>
-      <p class="intro">The continent faces a dual burden: infectious diseases such as malaria, HIV and tuberculosis, alongside rising rates of cancer and cardiovascular disease.</p>
-      <p style="margin-top:16px">Too few trials means patients wait longer for new treatments, and the world's most genetically diverse populations are underrepresented in the data behind new medicines. A major reason is that regulatory approvals and site readiness are slow and hard to predict.</p>
-    </div>
-    <div class="compare" aria-label="Comparison of Africa's share of global disease burden and of clinical trials">
-      <div class="row">
-        <div class="lbl"><span>Share of global disease burden</span><strong>~25%</strong></div>
-        <div class="meter"><i style="width:25%"></i></div>
-      </div>
-      <div class="row">
-        <div class="lbl"><span>Share of global clinical trials</span><strong>&lt;4%</strong></div>
-        <div class="meter t"><i style="width:4%"></i></div>
-      </div>
-    </div>
+    <p class="reveal">Good drugs are shelved every year for reasons that have nothing to do with biology. <span>We bring them back, matched to the patients whose genetics they were made for.</span></p>
   </div>
 </section>
 
-<section id="services">
+<section class="platform-head" id="platform">
   <div class="wrap">
-    <h2>What we do</h2>
-    <p class="intro">Faster startup, reliable operations and technology that works on the ground.</p>
-    <div class="services">
+    <div class="row reveal">
       <div>
-        <h3>Study startup<span class="tag ai">AI + expert review</span></h3>
-        <p>Ethics, regulatory and registry submissions prepared complete and first-time-right, then tracked to approval against one timeline.</p>
+        <p class="eyebrow">The platform</p>
+        <h2 class="h2">Lineage<span class="tm">™</span></h2>
       </div>
-      <div>
-        <h3>Trial operations<span class="tag">Building now</span></h3>
-        <p>Site activation, trial supply, patient recruitment and monitoring, run by our own clinical operations team to international GCP standards.</p>
+      <p>One decision engine for every asset: which drugs to pursue, which patients to enroll, what dose to give, and when to stop.</p>
+    </div>
+  </div>
+</section>
+<section class="story-sec" aria-label="How Lineage works">
+  <div class="story-card">
+    <div class="story-grid">
+      <div class="rail" role="tablist" aria-label="Lineage steps">
+        <span class="pill pill-ai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg>Lineage AI</span>
+        <button type="button" role="tab" aria-selected="false" aria-controls="step-1"><span class="track"><i></i></span><span class="num">01</span><span class="nm">Sourcing</span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="step-2"><span class="track"><i></i></span><span class="num">02</span><span class="nm">Prediction</span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="step-3"><span class="track"><i></i></span><span class="num">03</span><span class="nm">Trial simulation</span></button>
+        <span class="pill pill-clin">Clinical network</span>
+        <button type="button" role="tab" class="clin" aria-selected="false" aria-controls="step-4"><span class="track"><i></i></span><span class="num">04</span><span class="nm">Execution</span></button>
       </div>
-      <div>
-        <h3>Technology that fits your workflow</h3>
-        <p>Electronic data capture built for African sites, including low-bandwidth settings, and designed to connect with the systems sponsors already use.</p>
+      <div class="story-text">
+        <article id="step-1" role="tabpanel">
+          <div class="meta"><b>01 / 04</b><span class="tag">AI</span></div>
+          <h3>Sourcing</h3>
+          <p>Sourcing deprioritized and shelved clinical-stage assets in our focus areas.</p>
+        </article>
+        <article id="step-2" role="tabpanel">
+          <div class="meta"><b>02 / 04</b><span class="tag">AI</span></div>
+          <h3>Prediction</h3>
+          <p>Our models, trained on ancestry-aware genomic data, predict which patients each drug will work for.</p>
+        </article>
+        <article id="step-3" role="tabpanel">
+          <div class="meta"><b>03 / 04</b><span class="tag">AI</span></div>
+          <h3>Trial simulation</h3>
+          <p>Virtual trials test dose and patient selection before the first patient enrolls.</p>
+        </article>
+        <article id="step-4" class="clin" role="tabpanel">
+          <div class="meta"><b>04 / 04</b><span class="tag">CLINICAL</span></div>
+          <h3>Execution</h3>
+          <p>Our clinical network runs trials across Africa, then the world.</p>
+        </article>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="layer">
+          <div class="cap">SCANNING · REGISTRIES · FILINGS · PIPELINES</div>
+          <div class="cards"></div>
+          <div class="foot"><span>Shortlisted for evaluation</span><span style="font-family: var(--mono); color: var(--amber)">4 of 24</span></div>
+        </div>
+        <div class="layer">
+          <div class="cap">GENETIC VARIANTS × DRUG RESPONSE</div>
+          <div class="bars"></div>
+          <div class="legend"><span><i style="background:#FFB703"></i>Ancestry group A</span><span><i style="background:#8ECAE6"></i>Ancestry group B</span><span><i style="background:#219EBC"></i>Ancestry group C</span></div>
+          <div class="readouts">
+            <div><small>Predicted responders</small><strong style="color: var(--amber)">Scored by genotype</strong></div>
+            <div><small>Variant-linked risk</small><strong style="color: var(--sky)">Flagged per ancestry group</strong></div>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="cap">VIRTUAL COHORT</div>
+          <div class="cohort"></div>
+          <div class="curve">
+            <div class="lbl"><span>Dose → response</span><span><i></i>Predicted responder</span></div>
+            <svg viewBox="0 0 480 120" width="100%" height="80" preserveAspectRatio="none"><line x1="0" y1="118" x2="480" y2="118" stroke="rgba(142,202,230,0.3)"/><path class="dose" d="M0,112 C90,110 130,30 230,20 S400,12 480,12" fill="none" stroke="#FFB703" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="cap" style="color: var(--amber)">TRIAL NETWORK · SCHEMATIC</div>
+          <svg class="net" viewBox="0 0 520 380" width="100%">
+            <g fill="none" stroke-width="2" stroke-linecap="round">
+              <path class="local" d="M250,240 Q285,262 312,262" stroke="#FFB703"/>
+              <path class="local" style="--d:350ms" d="M250,240 Q300,226 345,236" stroke="#FFB703"/>
+              <path class="global" d="M250,240 Q240,140 270,80" stroke="#8ECAE6" stroke-dasharray="6 7"/>
+              <path class="global" style="--d:1200ms" d="M250,240 Q150,150 90,120" stroke="#8ECAE6" stroke-dasharray="6 7"/>
+            </g>
+            <g font-family="Inter, sans-serif" font-size="14" fill="#E6F3F9">
+              <circle cx="250" cy="240" r="9" fill="#FFB703"/><text x="196" y="268">Nigeria</text>
+              <g class="lnode"><circle cx="312" cy="262" r="8" fill="#FFB703"/><text x="300" y="292">Rwanda</text></g>
+              <g class="lnode" style="--d:900ms"><circle cx="345" cy="236" r="8" fill="#FFB703"/><text x="360" y="240">Kenya</text></g>
+              <g class="gnode" style="--d:1300ms"><circle cx="270" cy="80" r="7" fill="#8ECAE6"/><text x="284" y="84">Europe</text></g>
+              <g class="gnode" style="--d:1400ms"><circle cx="90" cy="120" r="7" fill="#8ECAE6"/><text x="50" y="104">United States</text></g>
+            </g>
+          </svg>
+          <div class="foot"><span><span style="color: var(--amber)">●</span> Proof of concept in Africa</span><span><span style="color: var(--sky)">●</span> Multi-region trials</span></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section class="contact" id="contact">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="intro">AI does the heavy lifting. People make the decisions.</p>
-    <ol class="steps">
-      <li>
-        <h3>AI prepares</h3>
-        <p>Our AI maps your protocol to each country's regulatory and ethics requirements, drafts the submission package and flags gaps before they turn into queries.</p>
-      </li>
-      <li>
-        <h3>Experts review</h3>
-        <p>Regulatory specialists with local experience check every document before it's submitted. Nothing goes out on AI alone.</p>
-      </li>
-      <li>
-        <h3>Our local team delivers</h3>
-        <p>We submit and follow through to approval, then activate sites and recruit patients, with timelines you can track in one dashboard.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="founder" id="team">
-  <div class="wrap">
-    <img src="headshot.jpg" alt="Toheeb Balogun" width="200" height="200">
-    <div>
-      <h3>Toheeb Balogun</h3>
-      <p class="role">Founder and CEO</p>
-      <div class="bio">
-        <p>Toheeb is a fifth-year PhD candidate at the University of California, San Diego, where his research uses AI and computer-aided drug design to accelerate drug discovery. His work on the dynamics of a bat coronavirus is published in <em>Biophysical Journal</em> (Cell Press). He also brings about two years of industry drug discovery experience across small molecules and peptides, and has received multiple academic awards and fellowships.</p>
-        <p>Born and raised in Nigeria, Toheeb combines deep local knowledge with international scientific training. He is GCP-certified and founded IBMT Clinical to make Africa a predictable, high-quality place to run clinical trials, and to build lasting research capacity across the continent.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contact alt" id="contact">
-  <div class="wrap">
-    <div>
-      <h2>Planning a study in Africa?</h2>
-      <p class="intro">Tell us about your protocol, timeline and countries of interest. We'll reply within two business days.</p>
-      <p class="mail"><a href="mailto:info@ibmtclinical.com">info@ibmtclinical.com</a></p>
-    </div>
-    <form id="contact-form" action="https://formspree.io/f/xdeapzjr" method="POST">
+    <h2 class="reveal">Let’s develop the next medicine together.</h2>
+    <p class="intro">Tell us about your asset, your site or your investment interest. We reply within two business days.</p>
+    <form class="form" id="contact-form" action="https://formspree.io/f/xdeapzjr" method="POST">
       <input type="hidden" name="_subject" value="New enquiry from ibmtclinical.com">
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Name<input name="name" autocomplete="name" required></label>
       <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-      <label>Organization<input name="organization" autocomplete="organization"></label>
-      <label>How can we help?<textarea name="message" required></textarea></label>
-      <button type="submit">Send message</button>
-      <p id="form-status" role="status" aria-live="polite"></p>
+      <label>I’m reaching out as<select name="role"><option>Asset owner</option><option>Clinical or academic centre</option><option>Investor</option><option>Candidate</option><option>Other</option></select></label>
+      <label class="full">Message<textarea name="message" required></textarea></label>
+      <div class="full"><button class="btn btn-amber btn-lg" type="submit">Send message</button></div>
+      <p id="form-status" class="full" role="status" aria-live="polite"></p>
     </form>
-    <script>
-    (function(){
-      var f=document.getElementById('contact-form'), st=document.getElementById('form-status'), btn=f.querySelector('button');
-      f.addEventListener('submit', function(e){
-        e.preventDefault(); btn.disabled=true; btn.textContent='Sending…'; st.className=''; st.textContent='';
-        fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
-          .then(function(r){ if(!r.ok) throw new Error(); f.reset(); st.className='ok'; st.textContent='Message sent. We\'ll reply within two business days.'; })
-          .catch(function(){ st.className='err'; st.textContent='Your message didn\'t send. Please try again or email info@ibmtclinical.com.'; })
-          .finally(function(){ btn.disabled=false; btn.textContent='Send message'; });
-      });
-    })();
-    </script>
+    <footer class="site-footer">
+      <span>&copy; 2026 IBMT Clinical. San Diego, California.</span>
+      <span class="links"><a href="mailto:info@ibmtclinical.com">info@ibmtclinical.com</a><a href="privacy.html">Privacy</a></span>
+    </footer>
   </div>
 </section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 IBMT Clinical. San Diego, California.</span>
-    <a href="mailto:info@ibmtclinical.com">info@ibmtclinical.com</a>
-  </div>
-</footer>
 </body>
 </html>
